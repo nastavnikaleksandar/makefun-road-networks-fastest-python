@@ -1,9 +1,19 @@
-# Road Networks — Python 3.13
+# Road Networks — Fastest Python Shortest Paths
 
-Multi-source Dijkstra for directed, non-negative weighted road networks.
-The implementation builds compact adjacency arrays by counting-sort offsets
-and stores heap entries as packed integer distance/node keys.
+[![make.fun · u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![rank](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/nastavnikaleksandar/makefun-road-networks-fastest-python/rank.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
+[![reward](https://make.fun/badge/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5/nastavnikaleksandar/makefun-road-networks-fastest-python/reward.svg)](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5)
 
-The program reads the single .in file from MAKEFUN_INPUT_DIR (fallback /input)
-and writes the matching .out file to MAKEFUN_OUTPUT_DIR (fallback /output).
-It uses only the Python standard library.
+A Python 3.13 solution for directed, non-negative weighted road networks. It uses multi-source Dijkstra with compact adjacency arrays built using counting-sort offsets and packed integer distance/node heap keys. The implementation uses only the Python standard library.
+
+## Run
+
+The make.fun runner reads the input file from  (default ) and writes the matching output file to  (default ).
+
+Run the test suite locally:
+
+
+
+## Competition
+
+This repository is an entry for the [make.fun Road Networks: Fastest Python Shortest Paths bounty](https://make.fun/bounty/u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5).
