@@ -8,11 +8,13 @@ A Python 3.13 solution for directed, non-negative weighted road networks. It use
 
 ## Run
 
-The make.fun runner reads the input file from  (default ) and writes the matching output file to  (default ).
+The make.fun runner reads the input file from the `MAKEFUN_INPUT_DIR` environment variable (default `/input`) and writes the matching output file to `MAKEFUN_OUTPUT_DIR` (default `/output`).
 
-Run the test suite locally:
+Run the test suite locally with:
 
-
+```bash
+python3.13 -m pytest -q
+```
 
 ## Competition
 
